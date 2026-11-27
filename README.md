@@ -19,6 +19,7 @@ inbox/       khái niệm đang học, chưa qua cổng chấm
 notes/       ghi chú đã qua cổng (mỗi khái niệm một file)
 templates/   mẫu ghi chú
 reviews/     nhật ký rà soát hằng tuần
+logs/        nhật ký chỗ bạn từng sai hoặc mơ hồ, mỗi khái niệm một file (dùng khi ôn lại)
 docs/        ví dụ và hướng dẫn
 MOC.md       bản đồ nội dung (mục lục theo chủ đề)
 CLAUDE.md    chỉ dẫn cho agent (tên file này để Claude Code tự đọc)

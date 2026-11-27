@@ -25,5 +25,5 @@ sources: []              # video, bài viết, sách bạn đã học
 ## Liên kết
 - [[khái-niệm-liên-quan]]
 
-## Góp ý của agent
-(Chỗ agent chỉ ra sai sót, mơ hồ. Ghi rõ "chưa kiểm chứng" nếu có.)
+## Bổ sung từ agent
+(Kiến thức ngoài lời của bạn, kèm nguồn dạng [tên](url). Ghi rõ "chưa kiểm chứng" nếu chưa đọc nguồn gốc. Sai sót của bạn không ghi ở đây mà ghi vào `logs/ten-khai-niem.md`.)

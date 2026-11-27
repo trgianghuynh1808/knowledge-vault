@@ -29,7 +29,9 @@ Chấm nghiêm: câu trả lời "đúng nghe quen" mà không có ví dụ ho�
 
 - Dùng `templates/concept.md`. Mỗi khái niệm một file trong `notes/`, tên dạng `ten-khai-niem.md` (chữ thường, không dấu, nối bằng gạch).
 - Phần "Giải thích của tôi" giữ nguyên ý và giọng của người dùng, chỉnh chính tả thôi.
-- Chỗ agent sửa hoặc bổ sung nằm riêng ở mục "Góp ý của agent", ghi rõ là góp ý.
+- Kiến thức agent bổ sung nằm riêng ở mục "Bổ sung từ agent", phải kèm nguồn, ghi rõ là của agent.
+- Chỗ người dùng nói sai hoặc mơ hồ khi được kiểm tra không ghi vào "Giải thích của tôi" hay "Bổ sung từ agent". Ghi vào `logs/ten-khai-niem.md` (cùng tên với ghi chú, mỗi lần một mục ngày, kèm cách hiểu đúng). Không ghi nhật ký trong file ghi chú.
+- Khi ôn lại một ghi chú, đọc `logs/ten-khai-niem.md` và hỏi lại các mục trong đó trước.
 - Điều agent không chắc đúng: ghi `chưa kiểm chứng`. Không khẳng định điều mình không biết chắc.
 - Gắn liên kết `[[...]]` tới ghi chú liên quan đã có. Chỉ liên kết tới file thật sự tồn tại, hoặc ghi rõ "chưa có ghi chú".
 - Sau khi tạo ghi chú, cập nhật `MOC.md` và đặt `review_due` (xem lịch ôn).
