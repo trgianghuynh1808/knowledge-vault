@@ -17,6 +17,10 @@ sources:
   - Layer đầu tiên nhận dữ liệu đầu vào. Mỗi nơ-ron ứng với một phần của dữ liệu.
   - Layer cuối cùng là kết quả trả lời.
   - Các layer trung gian xử lý thông tin.
+
+  ![Mạng nơ-ron với 784 nơ-ron ở layer đầu, 2 layer trung gian và 10 nơ-ron ở layer cuối (nhãn 0 đến 9)](../assets/neural-network-layers.png)
+  *Hình minh họa, ảnh chụp từ clip nguồn (xem `sources`).*
+
 - Một nơ-ron ở layer trung gian liên kết với tất cả nơ-ron của layer phía trước. Giá trị của nó có được bằng cách nhân từng nơ-ron phía trước với một trọng số, cộng bias, rồi đưa qua hàm Sigmoid để về lại khoảng 0 → 1.
 - Trọng số: số dương càng lớn thì ảnh hưởng càng mạnh, cùng chiều. Số gần 0 thì không liên quan. Số âm thì ngược chiều, càng âm càng ngược.
 - Bias: một số được cộng vào tổng để dịch ranh giới giữa âm và dương. Với ví dụ vận đơn, bias -8 làm trường hợp thiếu điều kiện ra số âm, trường hợp đủ điều kiện ra số dương.
