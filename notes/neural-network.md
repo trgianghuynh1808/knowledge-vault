@@ -22,6 +22,10 @@ sources:
   *Hình minh họa, ảnh chụp từ clip nguồn (xem `sources`).*
 
 - Một nơ-ron ở layer trung gian liên kết với tất cả nơ-ron của layer phía trước. Giá trị của nó có được bằng cách nhân từng nơ-ron phía trước với một trọng số, cộng bias, rồi đưa qua hàm Sigmoid để về lại khoảng 0 → 1.
+
+  ![Công thức a(1) = σ(W·a(0) + b) viết dạng ma trận, bên cạnh hình hai layer nối với nhau](../assets/neural-network-formula.png)
+  *Hình minh họa, ảnh chụp từ clip nguồn (xem `sources`): cùng phép tính "nhân trọng số, cộng bias, qua Sigmoid" nhưng viết dạng ma trận. Dạng ma trận chưa phải phần tôi tự giải thích.*
+
 - Trọng số: số dương càng lớn thì ảnh hưởng càng mạnh, cùng chiều. Số gần 0 thì không liên quan. Số âm thì ngược chiều, càng âm càng ngược.
 - Bias: một số được cộng vào tổng để dịch ranh giới giữa âm và dương. Với ví dụ vận đơn, bias -8 làm trường hợp thiếu điều kiện ra số âm, trường hợp đủ điều kiện ra số dương.
 - Sigmoid: số rất âm ra gần 0, số rất dương ra gần 1, số 0 ra 0,5. Không bao giờ ra đúng 0 hoặc 1.
